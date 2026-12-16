@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/ViewModel/ValidationRule
+END
+NotEmptyStringValidationRule.cs
+K 25
+svn:wc:ra_dav:version-url
+V 133
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/ViewModel/ValidationRule/NotEmptyStringValidationRule.cs
+END
+RelayValidationRule.cs
+K 25
+svn:wc:ra_dav:version-url
+V 124
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/ViewModel/ValidationRule/RelayValidationRule.cs
+END
+UserNameValidationRule.cs
+K 25
+svn:wc:ra_dav:version-url
+V 127
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/ViewModel/ValidationRule/UserNameValidationRule.cs
+END
+PortValidationRule.cs
+K 25
+svn:wc:ra_dav:version-url
+V 123
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/ViewModel/ValidationRule/PortValidationRule.cs
+END

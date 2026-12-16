@@ -1,0 +1,89 @@
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/ViewModel
+END
+IWizardPageTwoViewModel.cs
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/ViewModel/IWizardPageTwoViewModel.cs
+END
+WizardDialogViewModel.cs
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/ViewModel/WizardDialogViewModel.cs
+END
+SetupDialogViewModel.cs
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/ViewModel/SetupDialogViewModel.cs
+END
+ICameraNameViewModel.cs
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/ViewModel/ICameraNameViewModel.cs
+END
+IWizardPageViewModel.cs
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/ViewModel/IWizardPageViewModel.cs
+END
+ICameraCommunicationDialogViewModel.cs
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/ViewModel/ICameraCommunicationDialogViewModel.cs
+END
+WizardPageTwoViewModel.cs
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/ViewModel/WizardPageTwoViewModel.cs
+END
+IWizardPageOneViewModel.cs
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/ViewModel/IWizardPageOneViewModel.cs
+END
+CameraNameViewModel.cs
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/ViewModel/CameraNameViewModel.cs
+END
+IWizardDialogViewModel.cs
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/ViewModel/IWizardDialogViewModel.cs
+END
+ISetupDialogViewModel.cs
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/ViewModel/ISetupDialogViewModel.cs
+END
+WizardPageViewModel.cs
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/ViewModel/WizardPageViewModel.cs
+END
+CameraCommunicationDialogViewModel.cs
+K 25
+svn:wc:ra_dav:version-url
+V 111
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/ViewModel/CameraCommunicationDialogViewModel.cs
+END
+WizardPageOneViewModel.cs
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/ViewModel/WizardPageOneViewModel.cs
+END

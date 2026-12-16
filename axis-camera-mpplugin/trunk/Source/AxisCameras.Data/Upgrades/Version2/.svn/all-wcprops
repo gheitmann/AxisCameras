@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Data/Upgrades/Version2
+END
+Camera.cs
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Data/Upgrades/Version2/Camera.cs
+END
+PartialUpgradeFromVersion1To2.cs
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Data/Upgrades/Version2/PartialUpgradeFromVersion1To2.cs
+END

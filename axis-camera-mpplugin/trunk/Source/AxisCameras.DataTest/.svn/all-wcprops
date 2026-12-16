@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/521/trunk/Source/AxisCameras.DataTest
+END
+UpgradeDataTest.cs
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/521/trunk/Source/AxisCameras.DataTest/UpgradeDataTest.cs
+END
+FirmwareVersionTest.cs
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/521/trunk/Source/AxisCameras.DataTest/FirmwareVersionTest.cs
+END
+AxisCameras.DataTest.csproj
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/!svn/ver/501/trunk/Source/AxisCameras.DataTest/AxisCameras.DataTest.csproj
+END
+UpgradeTest.cs
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/521/trunk/Source/AxisCameras.DataTest/UpgradeTest.cs
+END
+packages.config
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/501/trunk/Source/AxisCameras.DataTest/packages.config
+END

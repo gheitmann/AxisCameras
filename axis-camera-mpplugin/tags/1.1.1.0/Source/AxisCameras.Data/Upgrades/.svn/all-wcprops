@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/356/tags/1.1.1.0/Source/AxisCameras.Data/Upgrades
+END
+IPartialUpgrade.cs
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/!svn/ver/356/tags/1.1.1.0/Source/AxisCameras.Data/Upgrades/IPartialUpgrade.cs
+END
+PartialUpgrade.cs
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/!svn/ver/356/tags/1.1.1.0/Source/AxisCameras.Data/Upgrades/PartialUpgrade.cs
+END
+UpgradeChainException.cs
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/!svn/ver/356/tags/1.1.1.0/Source/AxisCameras.Data/Upgrades/UpgradeChainException.cs
+END

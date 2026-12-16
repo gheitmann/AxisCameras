@@ -1,0 +1,113 @@
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service
+END
+DispatcherService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/DispatcherService.cs
+END
+ICameraCommunicationService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/ICameraCommunicationService.cs
+END
+ICurrentProcessService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/ICurrentProcessService.cs
+END
+CameraParameters.cs
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/CameraParameters.cs
+END
+IBrowserService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/IBrowserService.cs
+END
+IDispatcherService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/IDispatcherService.cs
+END
+WebClientTasks.cs
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/WebClientTasks.cs
+END
+ProductInformation.cs
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/ProductInformation.cs
+END
+Vapix.cs
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/Vapix.cs
+END
+IOService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/IOService.cs
+END
+NetworkEndpoint.cs
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/NetworkEndpoint.cs
+END
+ParameterParser.cs
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/ParameterParser.cs
+END
+CameraCommunicationService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/CameraCommunicationService.cs
+END
+IProductInformation.cs
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/IProductInformation.cs
+END
+IIOService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/IIOService.cs
+END
+CurrentProcessService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/CurrentProcessService.cs
+END
+BrowserService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/BrowserService.cs
+END
+IParameterParser.cs
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras.Configuration/Service/IParameterParser.cs
+END

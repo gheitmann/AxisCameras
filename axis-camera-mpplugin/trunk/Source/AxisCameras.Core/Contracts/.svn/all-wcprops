@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Core/Contracts
+END
+RequiresException.cs
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Core/Contracts/RequiresException.cs
+END
+Requires.cs
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Core/Contracts/Requires.cs
+END

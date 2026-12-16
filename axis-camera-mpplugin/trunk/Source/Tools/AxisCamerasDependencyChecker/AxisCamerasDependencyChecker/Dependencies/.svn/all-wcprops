@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/svn/!svn/ver/504/trunk/Source/Tools/AxisCamerasDependencyChecker/AxisCamerasDependencyChecker/Dependencies
+END
+AxisRtpSourceFilter.cs
+K 25
+svn:wc:ra_dav:version-url
+V 130
+/svn/!svn/ver/453/trunk/Source/Tools/AxisCamerasDependencyChecker/AxisCamerasDependencyChecker/Dependencies/AxisRtpSourceFilter.cs
+END
+EmbeddedAxisRtpSourceFilter.cs
+K 25
+svn:wc:ra_dav:version-url
+V 138
+/svn/!svn/ver/453/trunk/Source/Tools/AxisCamerasDependencyChecker/AxisCamerasDependencyChecker/Dependencies/EmbeddedAxisRtpSourceFilter.cs
+END

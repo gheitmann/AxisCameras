@@ -1,0 +1,83 @@
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/!svn/ver/504/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Rules
+END
+SecurityRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Rules/SecurityRules.dll
+END
+MobilityRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Rules/MobilityRules.dll
+END
+DesignRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Rules/DesignRules.dll
+END
+NamingRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Rules/NamingRules.dll
+END
+ReliabilityRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Rules/ReliabilityRules.dll
+END
+MaintainabilityRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Rules/MaintainabilityRules.dll
+END
+GlobalizationRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Rules/GlobalizationRules.dll
+END
+SecurityTransparencyRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Rules/SecurityTransparencyRules.dll
+END
+PerformanceRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Rules/PerformanceRules.dll
+END
+DataflowRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Rules/DataflowRules.dll
+END
+PortabilityRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Rules/PortabilityRules.dll
+END
+UsageRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Rules/UsageRules.dll
+END
+InteroperabilityRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Rules/InteroperabilityRules.dll
+END

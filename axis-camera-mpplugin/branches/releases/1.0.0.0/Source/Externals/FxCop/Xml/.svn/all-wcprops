@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/230/branches/releases/1.0.0.0/Source/Externals/FxCop/Xml
+END
+FxCopRichConsoleOutput.xsl
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/!svn/ver/230/branches/releases/1.0.0.0/Source/Externals/FxCop/Xml/FxCopRichConsoleOutput.xsl
+END
+CodeAnalysisReport.xsl
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/!svn/ver/230/branches/releases/1.0.0.0/Source/Externals/FxCop/Xml/CodeAnalysisReport.xsl
+END
+FxCopReport.xsl
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/!svn/ver/230/branches/releases/1.0.0.0/Source/Externals/FxCop/Xml/FxCopReport.xsl
+END
+VSConsoleOutput.xsl
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/!svn/ver/230/branches/releases/1.0.0.0/Source/Externals/FxCop/Xml/VSConsoleOutput.xsl
+END
+CustomDictionary.xsd
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/230/branches/releases/1.0.0.0/Source/Externals/FxCop/Xml/CustomDictionary.xsd
+END
+FxCopReportExcludes.xsl
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/!svn/ver/230/branches/releases/1.0.0.0/Source/Externals/FxCop/Xml/FxCopReportExcludes.xsl
+END

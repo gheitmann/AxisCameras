@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/!svn/ver/504/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Xml
+END
+CodeAnalysisReport.xsl
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Xml/CodeAnalysisReport.xsl
+END
+FxCopReport.xsl
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Xml/FxCopReport.xsl
+END
+VSConsoleOutput.xsl
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Xml/VSConsoleOutput.xsl
+END

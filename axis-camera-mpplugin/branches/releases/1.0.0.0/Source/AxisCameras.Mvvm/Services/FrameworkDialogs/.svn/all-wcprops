@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Mvvm/Services/FrameworkDialogs
+END
+IFileDialog.cs
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Mvvm/Services/FrameworkDialogs/IFileDialog.cs
+END
+WindowWrapper.cs
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Mvvm/Services/FrameworkDialogs/WindowWrapper.cs
+END
+FileDialogViewModel.cs
+K 25
+svn:wc:ra_dav:version-url
+V 116
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Mvvm/Services/FrameworkDialogs/FileDialogViewModel.cs
+END

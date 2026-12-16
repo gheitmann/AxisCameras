@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/531/trunk/Source/AxisCameras.Configuration
+END
+ConfigurationStarter.cs
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Configuration/ConfigurationStarter.cs
+END
+GlobalSuppressions.cs
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Configuration/GlobalSuppressions.cs
+END
+packages.config
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/508/trunk/Source/AxisCameras.Configuration/packages.config
+END
+AxisCameras.Configuration.csproj
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/!svn/ver/531/trunk/Source/AxisCameras.Configuration/AxisCameras.Configuration.csproj
+END
+IConfigurationStarter.cs
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Configuration/IConfigurationStarter.cs
+END

@@ -1,0 +1,71 @@
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/Service
+END
+NetworkEndpoint.cs
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/Service/NetworkEndpoint.cs
+END
+ICurrentProcessService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/Service/ICurrentProcessService.cs
+END
+ParameterParser.cs
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/Service/ParameterParser.cs
+END
+GetInformationFromCameraCompletedEventArgs.cs
+K 25
+svn:wc:ra_dav:version-url
+V 130
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/Service/GetInformationFromCameraCompletedEventArgs.cs
+END
+CameraCommunicationService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/Service/CameraCommunicationService.cs
+END
+IIOService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/Service/IIOService.cs
+END
+CurrentProcessService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/Service/CurrentProcessService.cs
+END
+IParameterParser.cs
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/Service/IParameterParser.cs
+END
+Vapix.cs
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/Service/Vapix.cs
+END
+ICameraCommunicationService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 115
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/Service/ICameraCommunicationService.cs
+END
+IOService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Configuration/Service/IOService.cs
+END

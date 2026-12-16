@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/!svn/ver/504/trunk/Source/Externals/Axis
+END
+AxisRTPSrcFilter.ax
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/397/trunk/Source/Externals/Axis/AxisRTPSrcFilter.ax
+END
+AxisRTPSrcFilterX64.ax
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/397/trunk/Source/Externals/Axis/AxisRTPSrcFilterX64.ax
+END
+AxisRTPSrcFilterEmb.ax
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/397/trunk/Source/Externals/Axis/AxisRTPSrcFilterEmb.ax
+END
+AxisRTPSrcFilterEmbX64.ax
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/397/trunk/Source/Externals/Axis/AxisRTPSrcFilterEmbX64.ax
+END
+AxisHTTPMPSrcFilter.ax
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/376/trunk/Source/Externals/Axis/AxisHTTPMPSrcFilter.ax
+END
+AxisHTTPMPSrcFilterX64.ax
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/417/trunk/Source/Externals/Axis/AxisHTTPMPSrcFilterX64.ax
+END
+amp_doc.chm
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/254/trunk/Source/Externals/Axis/amp_doc.chm
+END
+AxisFileWriter.dll
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/254/trunk/Source/Externals/Axis/AxisFileWriter.dll
+END
+AxisMediaParser.dll
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/254/trunk/Source/Externals/Axis/AxisMediaParser.dll
+END

@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 35
+/svn/!svn/ver/521/trunk/Source/Test
+END
+Test.csproj
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/501/trunk/Source/Test/Test.csproj
+END
+EventAsserter.cs
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/493/trunk/Source/Test/EventAsserter.cs
+END
+packages.config
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/501/trunk/Source/Test/packages.config
+END

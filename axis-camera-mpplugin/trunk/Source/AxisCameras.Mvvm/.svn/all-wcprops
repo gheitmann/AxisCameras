@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Mvvm
+END
+ViewModelBase.cs
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Mvvm/ViewModelBase.cs
+END
+DialogViewModelBase.cs
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Mvvm/DialogViewModelBase.cs
+END
+PropertyCache.cs
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/478/trunk/Source/AxisCameras.Mvvm/PropertyCache.cs
+END
+RelayCommand.cs
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Mvvm/RelayCommand.cs
+END
+GlobalSuppressions.cs
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Mvvm/GlobalSuppressions.cs
+END
+packages.config
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/508/trunk/Source/AxisCameras.Mvvm/packages.config
+END
+IDialogViewModelBase.cs
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Mvvm/IDialogViewModelBase.cs
+END
+IViewModelBase.cs
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Mvvm/IViewModelBase.cs
+END
+AxisCameras.Mvvm.csproj
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/509/trunk/Source/AxisCameras.Mvvm/AxisCameras.Mvvm.csproj
+END

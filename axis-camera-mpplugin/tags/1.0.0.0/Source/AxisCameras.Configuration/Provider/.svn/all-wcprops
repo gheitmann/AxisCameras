@@ -1,0 +1,77 @@
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/237/tags/1.0.0.0/Source/AxisCameras.Configuration/Provider
+END
+WizardDialogViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/!svn/ver/237/tags/1.0.0.0/Source/AxisCameras.Configuration/Provider/WizardDialogViewModelProvider.cs
+END
+WizardPageViewModelsProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/!svn/ver/237/tags/1.0.0.0/Source/AxisCameras.Configuration/Provider/WizardPageViewModelsProvider.cs
+END
+SetupDialogViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/!svn/ver/237/tags/1.0.0.0/Source/AxisCameras.Configuration/Provider/SetupDialogViewModelProvider.cs
+END
+ICameraConverter.cs
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/!svn/ver/237/tags/1.0.0.0/Source/AxisCameras.Configuration/Provider/ICameraConverter.cs
+END
+ICameraNameViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/!svn/ver/237/tags/1.0.0.0/Source/AxisCameras.Configuration/Provider/ICameraNameViewModelProvider.cs
+END
+ICameraCommunicationDialogViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 119
+/svn/!svn/ver/237/tags/1.0.0.0/Source/AxisCameras.Configuration/Provider/ICameraCommunicationDialogViewModelProvider.cs
+END
+CameraConverter.cs
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/237/tags/1.0.0.0/Source/AxisCameras.Configuration/Provider/CameraConverter.cs
+END
+IWizardDialogViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/svn/!svn/ver/237/tags/1.0.0.0/Source/AxisCameras.Configuration/Provider/IWizardDialogViewModelProvider.cs
+END
+IWizardPageViewModelsProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/!svn/ver/237/tags/1.0.0.0/Source/AxisCameras.Configuration/Provider/IWizardPageViewModelsProvider.cs
+END
+ISetupDialogViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/!svn/ver/237/tags/1.0.0.0/Source/AxisCameras.Configuration/Provider/ISetupDialogViewModelProvider.cs
+END
+CameraNameViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/!svn/ver/237/tags/1.0.0.0/Source/AxisCameras.Configuration/Provider/CameraNameViewModelProvider.cs
+END
+CameraCommunicationDialogViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 118
+/svn/!svn/ver/237/tags/1.0.0.0/Source/AxisCameras.Configuration/Provider/CameraCommunicationDialogViewModelProvider.cs
+END

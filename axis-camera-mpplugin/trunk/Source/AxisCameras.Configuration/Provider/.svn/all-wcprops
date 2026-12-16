@@ -1,0 +1,89 @@
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/531/trunk/Source/AxisCameras.Configuration/Provider
+END
+CameraSnapshotDialogViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 106
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Configuration/Provider/CameraSnapshotDialogViewModelProvider.cs
+END
+CameraViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Configuration/Provider/CameraViewModelProvider.cs
+END
+CameraConverter.cs
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/!svn/ver/531/trunk/Source/AxisCameras.Configuration/Provider/CameraConverter.cs
+END
+IWizardDialogViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Configuration/Provider/IWizardDialogViewModelProvider.cs
+END
+IWizardPageViewModelsProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Configuration/Provider/IWizardPageViewModelsProvider.cs
+END
+ISetupDialogViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Configuration/Provider/ISetupDialogViewModelProvider.cs
+END
+CameraParametersDialogViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Configuration/Provider/CameraParametersDialogViewModelProvider.cs
+END
+WizardDialogViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Configuration/Provider/WizardDialogViewModelProvider.cs
+END
+WizardPageViewModelsProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/!svn/ver/531/trunk/Source/AxisCameras.Configuration/Provider/WizardPageViewModelsProvider.cs
+END
+SetupDialogViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Configuration/Provider/SetupDialogViewModelProvider.cs
+END
+ICameraSnapshotDialogViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 107
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Configuration/Provider/ICameraSnapshotDialogViewModelProvider.cs
+END
+ICameraViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Configuration/Provider/ICameraViewModelProvider.cs
+END
+ICameraConverter.cs
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/!svn/ver/531/trunk/Source/AxisCameras.Configuration/Provider/ICameraConverter.cs
+END
+ICameraParametersDialogViewModelProvider.cs
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Configuration/Provider/ICameraParametersDialogViewModelProvider.cs
+END

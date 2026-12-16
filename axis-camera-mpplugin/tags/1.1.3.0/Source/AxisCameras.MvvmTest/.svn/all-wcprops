@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/547/tags/1.1.3.0/Source/AxisCameras.MvvmTest
+END
+AxisCameras.MvvmTest.csproj
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/!svn/ver/547/tags/1.1.3.0/Source/AxisCameras.MvvmTest/AxisCameras.MvvmTest.csproj
+END
+ViewModelBaseTest.cs
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/!svn/ver/547/tags/1.1.3.0/Source/AxisCameras.MvvmTest/ViewModelBaseTest.cs
+END
+DialogViewModelBaseTest.cs
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/!svn/ver/547/tags/1.1.3.0/Source/AxisCameras.MvvmTest/DialogViewModelBaseTest.cs
+END
+PropertyCacheTest.cs
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/!svn/ver/547/tags/1.1.3.0/Source/AxisCameras.MvvmTest/PropertyCacheTest.cs
+END
+RelayCommandTest.cs
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/!svn/ver/547/tags/1.1.3.0/Source/AxisCameras.MvvmTest/RelayCommandTest.cs
+END
+packages.config
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/547/tags/1.1.3.0/Source/AxisCameras.MvvmTest/packages.config
+END

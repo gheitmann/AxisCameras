@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/NUnit/lib
+END
+nunit-console-runner.dll
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/NUnit/lib/nunit-console-runner.dll
+END
+nunit.core.dll
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/NUnit/lib/nunit.core.dll
+END
+nunit.core.interfaces.dll
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/NUnit/lib/nunit.core.interfaces.dll
+END
+nunit.util.dll
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/NUnit/lib/nunit.util.dll
+END

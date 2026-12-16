@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Mvvm/Services/FrameworkDialogs/FolderBrowse
+END
+FolderBrowserDialog.cs
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Mvvm/Services/FrameworkDialogs/FolderBrowse/FolderBrowserDialog.cs
+END
+IFolderBrowserDialog.cs
+K 25
+svn:wc:ra_dav:version-url
+V 110
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Mvvm/Services/FrameworkDialogs/FolderBrowse/IFolderBrowserDialog.cs
+END
+FolderBrowserDialogViewModel.cs
+K 25
+svn:wc:ra_dav:version-url
+V 118
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Mvvm/Services/FrameworkDialogs/FolderBrowse/FolderBrowserDialogViewModel.cs
+END

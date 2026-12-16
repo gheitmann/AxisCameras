@@ -1,0 +1,52 @@
+10
+
+dir
+547
+http://axis-camera-mpplugin.googlecode.com/svn/tags/1.1.0.0/Source/Externals
+http://axis-camera-mpplugin.googlecode.com/svn
+
+
+
+2011-03-10T21:32:26.556773Z
+300
+mattias.kindborg
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+743037ad-d3f6-1e0c-2a57-c302d2592913
+
+Moq
+dir
+
+NUnit
+dir
+
+MSBuild
+dir
+
+FxCop
+dir
+
+MediaPortal
+dir
+
+Autofac
+dir
+
+Reactive Extensions
+dir
+
+Axis
+dir
+

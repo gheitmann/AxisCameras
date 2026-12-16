@@ -1,0 +1,53 @@
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/228/branches/releases/1.0.0.0/Source/AxisCameras
+END
+Player.cs
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras/Player.cs
+END
+GlobalSuppressions.cs
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/!svn/ver/225/branches/releases/1.0.0.0/Source/AxisCameras/GlobalSuppressions.cs
+END
+app.config
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras/app.config
+END
+NetworkConfiguration.cs
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras/NetworkConfiguration.cs
+END
+SetupForm.cs
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/225/branches/releases/1.0.0.0/Source/AxisCameras/SetupForm.cs
+END
+PluginModule.cs
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras/PluginModule.cs
+END
+IPlayer.cs
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras/IPlayer.cs
+END
+AxisCameras.csproj
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/!svn/ver/225/branches/releases/1.0.0.0/Source/AxisCameras/AxisCameras.csproj
+END

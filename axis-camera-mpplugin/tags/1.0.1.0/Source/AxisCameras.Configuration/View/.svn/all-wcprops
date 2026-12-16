@@ -1,0 +1,95 @@
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/View
+END
+CameraCommunicationDialog.xaml
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/View/CameraCommunicationDialog.xaml
+END
+WizardPageOne.xaml
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/View/WizardPageOne.xaml
+END
+CameraCommunicationDialog.xaml.cs
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/View/CameraCommunicationDialog.xaml.cs
+END
+WizardPageOne.xaml.cs
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/View/WizardPageOne.xaml.cs
+END
+WizardDialogResources.xaml
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/View/WizardDialogResources.xaml
+END
+SetupDialogResources.xaml
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/View/SetupDialogResources.xaml
+END
+SetupDialog.xaml
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/View/SetupDialog.xaml
+END
+WizardDialog.xaml
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/View/WizardDialog.xaml
+END
+SetupDialog.xaml.cs
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/View/SetupDialog.xaml.cs
+END
+WizardDialog.xaml.cs
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/View/WizardDialog.xaml.cs
+END
+ImageBytesConverter.cs
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/View/ImageBytesConverter.cs
+END
+WizardPageTwo.xaml
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/View/WizardPageTwo.xaml
+END
+WizardPageResources.xaml
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/View/WizardPageResources.xaml
+END
+CameraCommunicationDialogResources.xaml
+K 25
+svn:wc:ra_dav:version-url
+V 108
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/View/CameraCommunicationDialogResources.xaml
+END
+WizardPageTwo.xaml.cs
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Configuration/View/WizardPageTwo.xaml.cs
+END

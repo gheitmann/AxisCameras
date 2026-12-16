@@ -1,0 +1,107 @@
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop
+END
+FxCopCmd.exe
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/FxCopCmd.exe
+END
+FxCop.chm
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/FxCop.chm
+END
+Microsoft.VisualStudio.CodeAnalysis.dll
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/Microsoft.VisualStudio.CodeAnalysis.dll
+END
+FxCopCmd.exe.config
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/FxCopCmd.exe.config
+END
+FxCopUI.dll
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/FxCopUI.dll
+END
+msdia100.dll
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/msdia100.dll
+END
+FxCopSdk.dll
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/FxCopSdk.dll
+END
+FxCop.exe
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/FxCop.exe
+END
+CustomDictionary.xml
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/CustomDictionary.xml
+END
+FxCopCommon.dll
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/FxCopCommon.dll
+END
+FxCop.exe.config
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/FxCop.exe.config
+END
+Microsoft.VisualStudio.CodeAnalysis.Interop.dll
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/Microsoft.VisualStudio.CodeAnalysis.Interop.dll
+END
+MSSpell3.dll
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/MSSpell3.dll
+END
+Microsoft.Cci.dll
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/Microsoft.Cci.dll
+END
+Microsoft.VisualStudio.CodeAnalysis.Common.dll
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/Microsoft.VisualStudio.CodeAnalysis.Common.dll
+END
+MSSp3en.lex
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/MSSp3en.lex
+END
+MSSp3ena.lex
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/401/tags/1.1.2.0/Source/Externals/FxCop/MSSp3ena.lex
+END

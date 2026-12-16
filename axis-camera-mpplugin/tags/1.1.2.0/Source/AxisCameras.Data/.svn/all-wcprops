@@ -1,0 +1,53 @@
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/401/tags/1.1.2.0/Source/AxisCameras.Data
+END
+GlobalSuppressions.cs
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/401/tags/1.1.2.0/Source/AxisCameras.Data/GlobalSuppressions.cs
+END
+PluginSettings.cs
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/401/tags/1.1.2.0/Source/AxisCameras.Data/PluginSettings.cs
+END
+UpgradeData.cs
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/401/tags/1.1.2.0/Source/AxisCameras.Data/UpgradeData.cs
+END
+AxisCameras.Data.csproj
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/!svn/ver/401/tags/1.1.2.0/Source/AxisCameras.Data/AxisCameras.Data.csproj
+END
+DataPersistenceInformation.cs
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/!svn/ver/401/tags/1.1.2.0/Source/AxisCameras.Data/DataPersistenceInformation.cs
+END
+Camera.cs
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/401/tags/1.1.2.0/Source/AxisCameras.Data/Camera.cs
+END
+IPluginSettings.cs
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/401/tags/1.1.2.0/Source/AxisCameras.Data/IPluginSettings.cs
+END
+IUpgradeData.cs
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/401/tags/1.1.2.0/Source/AxisCameras.Data/IUpgradeData.cs
+END

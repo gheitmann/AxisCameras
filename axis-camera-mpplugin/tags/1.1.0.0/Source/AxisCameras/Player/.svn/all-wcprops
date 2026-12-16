@@ -1,0 +1,53 @@
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras/Player
+END
+MediaPortalPlayer.cs
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras/Player/MediaPortalPlayer.cs
+END
+ICameraPlayer.cs
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras/Player/ICameraPlayer.cs
+END
+VideoUrlBuilder.cs
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras/Player/VideoUrlBuilder.cs
+END
+FirmwareVersion.cs
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras/Player/FirmwareVersion.cs
+END
+CameraPlayer.cs
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras/Player/CameraPlayer.cs
+END
+IMediaPortalPlayer.cs
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras/Player/IMediaPortalPlayer.cs
+END
+Vapix.cs
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras/Player/Vapix.cs
+END
+IVideoUrlBuilder.cs
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/!svn/ver/331/tags/1.1.0.0/Source/AxisCameras/Player/IVideoUrlBuilder.cs
+END

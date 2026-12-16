@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 98
+/svn/!svn/ver/547/tags/1.1.3.0/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Msbuild
+END
+Microsoft.CodeAnalysis.Targets
+K 25
+svn:wc:ra_dav:version-url
+V 129
+/svn/!svn/ver/547/tags/1.1.3.0/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Msbuild/Microsoft.CodeAnalysis.Targets
+END
+fxcoptask.dll
+K 25
+svn:wc:ra_dav:version-url
+V 112
+/svn/!svn/ver/547/tags/1.1.3.0/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Msbuild/fxcoptask.dll
+END
+Microsoft.VisualStudio.CodeAnalysis.Sdk.dll
+K 25
+svn:wc:ra_dav:version-url
+V 142
+/svn/!svn/ver/547/tags/1.1.3.0/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Msbuild/Microsoft.VisualStudio.CodeAnalysis.Sdk.dll
+END
+Microsoft.VisualStudio.CodeAnalysis.dll
+K 25
+svn:wc:ra_dav:version-url
+V 138
+/svn/!svn/ver/547/tags/1.1.3.0/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Msbuild/Microsoft.VisualStudio.CodeAnalysis.dll
+END

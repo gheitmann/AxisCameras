@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/504/trunk/Source/Externals/MediaPortal
+END
+Utils.dll
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/430/trunk/Source/Externals/MediaPortal/Utils.dll
+END
+readme.txt
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/430/trunk/Source/Externals/MediaPortal/readme.txt
+END
+Dialogs.dll
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/430/trunk/Source/Externals/MediaPortal/Dialogs.dll
+END
+Common.Utils.dll
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/430/trunk/Source/Externals/MediaPortal/Common.Utils.dll
+END
+Core.dll
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/430/trunk/Source/Externals/MediaPortal/Core.dll
+END
+Bass.Net.dll
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/500/trunk/Source/Externals/MediaPortal/Bass.Net.dll
+END

@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Data/IO
+END
+IOService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Data/IO/IOService.cs
+END
+IIOService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/521/trunk/Source/AxisCameras.Data/IO/IIOService.cs
+END

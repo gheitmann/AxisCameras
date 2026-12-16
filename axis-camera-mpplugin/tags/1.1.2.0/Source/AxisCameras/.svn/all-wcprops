@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/401/tags/1.1.2.0/Source/AxisCameras
+END
+AxisCameras.csproj
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/401/tags/1.1.2.0/Source/AxisCameras/AxisCameras.csproj
+END
+GlobalSuppressions.cs
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/401/tags/1.1.2.0/Source/AxisCameras/GlobalSuppressions.cs
+END
+app.config
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/401/tags/1.1.2.0/Source/AxisCameras/app.config
+END
+NetworkConfiguration.cs
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/401/tags/1.1.2.0/Source/AxisCameras/NetworkConfiguration.cs
+END
+SetupForm.cs
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/401/tags/1.1.2.0/Source/AxisCameras/SetupForm.cs
+END
+PluginModule.cs
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/401/tags/1.1.2.0/Source/AxisCameras/PluginModule.cs
+END

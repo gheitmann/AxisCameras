@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Mvvm/Services
+END
+WindowServiceBehaviors.cs
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Mvvm/Services/WindowServiceBehaviors.cs
+END
+IWindowService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Mvvm/Services/IWindowService.cs
+END
+WindowService.cs
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/!svn/ver/276/tags/1.0.1.0/Source/AxisCameras.Mvvm/Services/WindowService.cs
+END

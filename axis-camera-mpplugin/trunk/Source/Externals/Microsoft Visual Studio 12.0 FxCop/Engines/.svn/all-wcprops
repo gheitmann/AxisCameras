@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/504/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Engines
+END
+PhoenixAnalysisEngine.dll
+K 25
+svn:wc:ra_dav:version-url
+V 117
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Engines/PhoenixAnalysisEngine.dll
+END
+IntrospectionAnalysisEngine.dll
+K 25
+svn:wc:ra_dav:version-url
+V 123
+/svn/!svn/ver/454/trunk/Source/Externals/Microsoft%20Visual%20Studio%2012.0%20FxCop/Engines/IntrospectionAnalysisEngine.dll
+END

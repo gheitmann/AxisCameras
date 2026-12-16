@@ -1,0 +1,65 @@
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Mvvm
+END
+GlobalSuppressions.cs
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Mvvm/GlobalSuppressions.cs
+END
+PasswordBoxBehaviors.cs
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Mvvm/PasswordBoxBehaviors.cs
+END
+IDialogViewModelBase.cs
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Mvvm/IDialogViewModelBase.cs
+END
+IViewModelBase.cs
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Mvvm/IViewModelBase.cs
+END
+AxisCameras.Mvvm.csproj
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Mvvm/AxisCameras.Mvvm.csproj
+END
+LifetimeBehaviors.cs
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Mvvm/LifetimeBehaviors.cs
+END
+ViewModelBase.cs
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Mvvm/ViewModelBase.cs
+END
+DialogViewModelBase.cs
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Mvvm/DialogViewModelBase.cs
+END
+ListBoxBehaviors.cs
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Mvvm/ListBoxBehaviors.cs
+END
+RelayCommand.cs
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Mvvm/RelayCommand.cs
+END

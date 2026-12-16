@@ -1,0 +1,173 @@
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions
+END
+System.Linq.Async.xml
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Linq.Async.xml
+END
+System.Threading.dll
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Threading.dll
+END
+System.Reactive.ExtendedProfile.xml
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Reactive.ExtendedProfile.xml
+END
+System.Observable.xml
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Observable.xml
+END
+System.Interactive.chm
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Interactive.chm
+END
+System.CoreEx.xml
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.CoreEx.xml
+END
+System.Reactive.Testing.chm
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Reactive.Testing.chm
+END
+System.Linq.Async.chm
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Linq.Async.chm
+END
+redist.txt
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/redist.txt
+END
+System.Interactive.dll
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Interactive.dll
+END
+System.Reactive.ExtendedProfile.chm
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Reactive.ExtendedProfile.chm
+END
+System.Reactive.Testing.dll
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Reactive.Testing.dll
+END
+System.Linq.Async.dll
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Linq.Async.dll
+END
+System.Observable.chm
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Observable.chm
+END
+System.CoreEx.chm
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.CoreEx.chm
+END
+System.Reactive.ExtendedProfile.dll
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Reactive.ExtendedProfile.dll
+END
+System.Observable.dll
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Observable.dll
+END
+System.CoreEx.dll
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.CoreEx.dll
+END
+System.Reactive.ClientProfile.xml
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Reactive.ClientProfile.xml
+END
+System.Reactive.xml
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Reactive.xml
+END
+System.Threading.xml
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Threading.xml
+END
+System.Reactive.ClientProfile.chm
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Reactive.ClientProfile.chm
+END
+System.Reactive.chm
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Reactive.chm
+END
+System.Reactive.ClientProfile.dll
+K 25
+svn:wc:ra_dav:version-url
+V 103
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Reactive.ClientProfile.dll
+END
+System.Threading.chm
+K 25
+svn:wc:ra_dav:version-url
+V 90
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Threading.chm
+END
+System.Reactive.dll
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Reactive.dll
+END
+System.Interactive.xml
+K 25
+svn:wc:ra_dav:version-url
+V 92
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Interactive.xml
+END
+System.Reactive.Testing.xml
+K 25
+svn:wc:ra_dav:version-url
+V 97
+/svn/!svn/ver/331/tags/1.1.0.0/Source/Externals/Reactive%20Extensions/System.Reactive.Testing.xml
+END

@@ -1,0 +1,65 @@
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/276/tags/1.0.1.0/Source/Externals/FxCop/Rules
+END
+PortabilityRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/!svn/ver/276/tags/1.0.1.0/Source/Externals/FxCop/Rules/PortabilityRules.dll
+END
+UsageRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/276/tags/1.0.1.0/Source/Externals/FxCop/Rules/UsageRules.dll
+END
+InteroperabilityRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/!svn/ver/276/tags/1.0.1.0/Source/Externals/FxCop/Rules/InteroperabilityRules.dll
+END
+SecurityRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/!svn/ver/276/tags/1.0.1.0/Source/Externals/FxCop/Rules/SecurityRules.dll
+END
+MobilityRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/!svn/ver/276/tags/1.0.1.0/Source/Externals/FxCop/Rules/MobilityRules.dll
+END
+DesignRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/276/tags/1.0.1.0/Source/Externals/FxCop/Rules/DesignRules.dll
+END
+NamingRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/276/tags/1.0.1.0/Source/Externals/FxCop/Rules/NamingRules.dll
+END
+GlobalizationRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/!svn/ver/276/tags/1.0.1.0/Source/Externals/FxCop/Rules/GlobalizationRules.dll
+END
+SecurityTransparencyRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/!svn/ver/276/tags/1.0.1.0/Source/Externals/FxCop/Rules/SecurityTransparencyRules.dll
+END
+PerformanceRules.dll
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/!svn/ver/276/tags/1.0.1.0/Source/Externals/FxCop/Rules/PerformanceRules.dll
+END

@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/!svn/ver/504/trunk/Source/Tools/AxisCamerasDependencyChecker/AxisCamerasDependencyChecker
+END
+DependencyResult.cs
+K 25
+svn:wc:ra_dav:version-url
+V 114
+/svn/!svn/ver/461/trunk/Source/Tools/AxisCamerasDependencyChecker/AxisCamerasDependencyChecker/DependencyResult.cs
+END
+GlobalSuppressions.cs
+K 25
+svn:wc:ra_dav:version-url
+V 116
+/svn/!svn/ver/461/trunk/Source/Tools/AxisCamerasDependencyChecker/AxisCamerasDependencyChecker/GlobalSuppressions.cs
+END
+Logger.cs
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/!svn/ver/461/trunk/Source/Tools/AxisCamerasDependencyChecker/AxisCamerasDependencyChecker/Logger.cs
+END
+AxisCamerasDependencyChecker.csproj
+K 25
+svn:wc:ra_dav:version-url
+V 130
+/svn/!svn/ver/461/trunk/Source/Tools/AxisCamerasDependencyChecker/AxisCamerasDependencyChecker/AxisCamerasDependencyChecker.csproj
+END
+app.config
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/!svn/ver/442/trunk/Source/Tools/AxisCamerasDependencyChecker/AxisCamerasDependencyChecker/app.config
+END
+Program.cs
+K 25
+svn:wc:ra_dav:version-url
+V 105
+/svn/!svn/ver/461/trunk/Source/Tools/AxisCamerasDependencyChecker/AxisCamerasDependencyChecker/Program.cs
+END
+IDependency.cs
+K 25
+svn:wc:ra_dav:version-url
+V 109
+/svn/!svn/ver/447/trunk/Source/Tools/AxisCamerasDependencyChecker/AxisCamerasDependencyChecker/IDependency.cs
+END

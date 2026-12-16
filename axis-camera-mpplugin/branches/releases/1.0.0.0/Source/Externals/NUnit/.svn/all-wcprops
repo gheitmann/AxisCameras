@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/NUnit
+END
+nunit.mocks.dll
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/NUnit/nunit.mocks.dll
+END
+nunit.framework.dll
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/NUnit/nunit.framework.dll
+END
+pnunit.framework.dll
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/NUnit/pnunit.framework.dll
+END
+nunit.framework.xml
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/NUnit/nunit.framework.xml
+END
+nunit-console.exe
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/NUnit/nunit-console.exe
+END
+nunit-console.exe.config
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/NUnit/nunit-console.exe.config
+END

@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/MediaPortal
+END
+Core.dll
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/MediaPortal/Core.dll
+END
+MpeCore.dll
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/MediaPortal/MpeCore.dll
+END
+Bass.Net.dll
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/MediaPortal/Bass.Net.dll
+END
+Utils.dll
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/MediaPortal/Utils.dll
+END
+Dialogs.dll
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/Externals/MediaPortal/Dialogs.dll
+END

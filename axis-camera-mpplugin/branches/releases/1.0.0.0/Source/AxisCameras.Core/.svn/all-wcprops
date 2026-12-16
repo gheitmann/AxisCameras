@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Core
+END
+GlobalSuppressions.cs
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Core/GlobalSuppressions.cs
+END
+ISingleInstance.cs
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Core/ISingleInstance.cs
+END
+Lazy.cs
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Core/Lazy.cs
+END
+Log.cs
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Core/Log.cs
+END
+AxisCameras.Core.csproj
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/!svn/ver/222/branches/releases/1.0.0.0/Source/AxisCameras.Core/AxisCameras.Core.csproj
+END
