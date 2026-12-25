@@ -1,0 +1,52 @@
+{
+  "name": "AxisCameras",
+  "id": "b4c5d6e7-f8a9-4b0c-9d1e-2f3a4b5c6d7e",
+  "version": [
+    1,
+    4,
+    1,
+    0
+  ],
+  "author": "gheitmann",
+  "homepage": "",
+  "forum_page": "",
+  "description": "Axis cameras plugin for MediaPortal 1.39.",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/{0a9b4746-2ac2-4286-9825-f20090421be6}-AxisCameras.dll",
+      "dest": "%Plugins%\\Windows\\AxisCameras.dll",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{7977151a-58ee-4548-bb31-8f3bd31f9e40}-AxisCameras.Core.dll",
+      "dest": "%Plugins%\\Windows\\AxisCameras.Core.dll",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{53686dc3-567d-4739-a805-88345a5e45bc}-AxisCameras.Data.dll",
+      "dest": "%Plugins%\\Windows\\AxisCameras.Data.dll",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{d691d650-de5c-4562-9c35-7c58754e03b5}-AxisCameras.Mvvm.dll",
+      "dest": "%Plugins%\\Windows\\AxisCameras.Mvvm.dll",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{f38d1f2f-f322-4586-8af3-94c80a635ba4}-AxisCameras.Configuration.dll",
+      "dest": "%Plugins%\\Windows\\AxisCameras.Configuration.dll",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{782ab207-93f9-4d4c-aa52-4cc3562e36fa}-Autofac.dll",
+      "dest": "%Plugins%\\Windows\\Autofac.dll",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{bff22f4d-ec04-419b-bcfd-8668c212677d}-System.Windows.Interactivity.dll",
+      "dest": "%Plugins%\\Windows\\System.Windows.Interactivity.dll",
+      "update": "OverwriteIfOlder"
+    }
+  ]
+}
