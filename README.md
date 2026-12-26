@@ -38,11 +38,11 @@ MediaPortal 1.39 skins carry this plugin's layouts and media.
 <!-- final-verification-screenshots -->
 ## Screenshots
 
-Curated screenshots from the MediaPortal 1.39 end-to-end verification (AxisCameras, x64, seeded test data):
+Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification (AxisCameras, x64, 1920x1080, seeded test data):
 
 | Skin | View | Screenshot |
 | --- | --- | --- |
-| Apollo | Main window | ![AxisCameras – Apollo – Main window](docs/screenshots/x64-Apollo-main-01.png) |
-| Apollo | Interaction state | ![AxisCameras – Apollo – Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
-| Ares | Main window | ![AxisCameras – Ares – Main window](docs/screenshots/x64-Ares-main-01.png) |
-| Ares | Interaction state | ![AxisCameras – Ares – Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
+| Apollo | Interaction state | ![AxisCameras - Apollo - Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
+| Apollo | Main window | ![AxisCameras - Apollo - Main window](docs/screenshots/x64-Apollo-main-01.png) |
+| Ares | Interaction state | ![AxisCameras - Ares - Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
+| Ares | Main window | ![AxisCameras - Ares - Main window](docs/screenshots/x64-Ares-main-01.png) |
